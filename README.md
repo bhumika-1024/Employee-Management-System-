@@ -54,6 +54,7 @@ Development Tools
 ESLint
 Vite
 npm
+
 📁 Project Structure
 Employee-Management-System-
 │
