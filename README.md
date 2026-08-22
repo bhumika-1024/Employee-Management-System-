@@ -3,8 +3,8 @@ Employee Management System
 A simple Employee Management System built using React, Vite, and Tailwind CSS.
 
 The application has separate dashboards for Admin and Employee, allowing admins to create and assign tasks while employees can manage their assigned tasks.
-
-🚀 Features
+<br>
+🚀 Features<br>
 Admin and Employee login
 Separate Admin and Employee dashboards
 Create and assign tasks
@@ -15,60 +15,15 @@ Mark tasks as failed
 Task statistics
 LocalStorage for data persistence
 Responsive UI with Tailwind CSS
-🛠️ Tech Stack
-React 19
-Vite
-Tailwind CSS
-JavaScript / JSX
-React Context API
-LocalStorage
-📁 Project Structure
-src/
-│
-├── components/
-│   ├── Auth/
-│   │   └── Login.jsx
-│   │
-│   ├── Dashboard/
-│   │   ├── AdminDashboard.jsx
-│   │   └── EmployeeDashboard.jsx
-│   │
-│   ├── TaskList/
-│   │   ├── TaskList.jsx
-│   │   ├── NewTask.jsx
-│   │   ├── AcceptTask.jsx
-│   │   ├── CompleteTask.jsx
-│   │   └── FailedTask.jsx
-│   │
-│   └── other/
-│       ├── Header.jsx
-│       ├── CreateTask.jsx
-│       ├── AllTask.jsx
-│       └── TaskListNumbers.jsx
-│
-├── context/
-│   └── AuthProvider.jsx
-│
-├── utils/
-│   └── LocalStorage.jsx
-│
-├── App.jsx
-├── main.jsx
-└── index.css
+<br><br>
+🛠️ Tech Stack<br>
+React 19<br>
+Vite<br>
+Tailwind CSS<br>
+JavaScript / JSX<br>
+React Context API<br>
+LocalStorage<br>
 
-🔄 How It Works
-Login
-  │
-  ├── Admin
-  │     └── Create & Assign Tasks
-  │
-  └── Employee
-        └── Manage Assigned Tasks
-                │
-                ├── New
-                ├── Accepted
-                ├── Completed
-                └── Failed
 
 ⚙️ Installation
 1. Clone the repository
