@@ -6,9 +6,15 @@ export const AuthContext = createContext()
 const AuthProvider = ({children}) => {
     const [userData, setUserData] = useState(null)
     useEffect(() => {
-      const {employees} = getLocalStorage()
-      setUserData(employees)
-    }, [])
+      const existingEmployees = localStorage.getItem('employees')
+
+      if (!existingEmployees) {
+          setLocalStorage()
+      }
+
+    const { employees } = getLocalStorage()
+    setUserData(employees)
+}, [])
     
 const updateTask = (employeeId, taskIndex, newStatus) => {
 
